@@ -33,6 +33,7 @@
 | Tópicos de Matemática I | [Estudo de funções e métodos numéricos](https://github.com/gleissontrindade-dotcom/topicos-matematica-1) | Python, NumPy, Matplotlib | ✅ Concluído | 20/20 |
 | Programação | [Pokégramação: gestão de um estádio Pokémon](https://github.com/gleissontrindade-dotcom/programacao-pokegramacao) | Python (POO) | ✅ Concluído | 20/20 |
 | Análise Exploratória de Dados | [Saúde psicológica e bem-estar dos alunos](https://github.com/gleissontrindade-dotcom/aed-caso-pratico-17) | R, Quarto, Excel, Jamovi | ✅ Concluído | A aguardar |
+| Dados na Ciência, Gestão e Sociedade | [Previsão do abandono académico (CRISP-DM)](https://github.com/gleissontrindade-dotcom/dcgs-abandono-escolar) | Orange, Machine Learning | ✅ Concluído | 19,3/20 |
 | Tópicos de Matemática I | 2.º trabalho: integração e derivação numéricas, EDO | Python, NumPy | 🚧 Entrega a 28 dez 2026 | — |
 
 ## 📊 Estatísticas GitHub
