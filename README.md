@@ -28,12 +28,12 @@
 
 ## 📚 Projetos da faculdade
 
-| Unidade curricular | Projeto | Tecnologias | Estado |
-|---|---|---|---|
-| Tópicos de Matemática I | [Estudo de funções e métodos numéricos](https://github.com/gleissontrindade-dotcom/topicos-matematica-1) | Python, NumPy, Matplotlib | ✅ Concluído |
-| Programação | Projeto individual | Python | 🚧 Entrega a 30 nov 2026 |
-| Análise Exploratória de Dados | Trabalho de grupo, com apresentação | R, Excel | 🚧 Apresentação a 14 dez 2026 |
-| Tópicos de Matemática I | 2.º trabalho: derivação, integração numérica e EDO | Python, NumPy | 🗓️ Previsto (dez 2026) |
+| Unidade curricular | Projeto | Tecnologias | Estado | Nota |
+|---|---|---|---|---|
+| Tópicos de Matemática I | [Estudo de funções e métodos numéricos](https://github.com/gleissontrindade-dotcom/topicos-matematica-1) | Python, NumPy, Matplotlib | ✅ Concluído | 20/20 |
+| Programação | [Pokégramação: gestão de um estádio Pokémon](https://github.com/gleissontrindade-dotcom/programacao-pokegramacao) | Python (POO) | ✅ Concluído | 20/20 |
+| Análise Exploratória de Dados | [Saúde psicológica e bem-estar dos alunos](https://github.com/gleissontrindade-dotcom/aed-caso-pratico-17) | R, Quarto, Excel, Jamovi | ✅ Concluído | A aguardar |
+| Tópicos de Matemática I | 2.º trabalho: integração e derivação numéricas, EDO | Python, NumPy | 🚧 Entrega a 28 dez 2026 | — |
 
 ## 📊 Estatísticas GitHub
 
