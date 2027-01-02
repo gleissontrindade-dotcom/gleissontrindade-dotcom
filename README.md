@@ -28,13 +28,42 @@
 
 ## 📚 Projetos da faculdade
 
-| Unidade curricular | Projeto | Tecnologias | Estado | Nota |
-|---|---|---|---|---|
-| Tópicos de Matemática I | [Estudo de funções e métodos numéricos](https://github.com/gleissontrindade-dotcom/topicos-matematica-1) | Python, NumPy, Matplotlib | ✅ Concluído | 20/20 |
-| Programação | [Pokégramação: gestão de um estádio Pokémon](https://github.com/gleissontrindade-dotcom/programacao-pokegramacao) | Python (POO) | ✅ Concluído | 20/20 |
-| Análise Exploratória de Dados | [Saúde psicológica e bem-estar dos alunos](https://github.com/gleissontrindade-dotcom/aed-caso-pratico-17) | R, Quarto, Excel, Jamovi | ✅ Concluído | A aguardar |
-| Dados na Ciência, Gestão e Sociedade | [Previsão do abandono académico (CRISP-DM)](https://github.com/gleissontrindade-dotcom/dcgs-abandono-escolar) | Orange, Machine Learning | ✅ Concluído | 19,3/20 |
-| Tópicos de Matemática I | [Integração, derivação numérica e EDO (2.º trabalho)](https://github.com/gleissontrindade-dotcom/topicos-matematica-1-trabalho-2) | Python, NumPy, Matplotlib | ✅ Concluído | 20/20 |
+Licenciatura em Ciência de Dados · Iscte (pós-laboral) · 2026–2029 — clica em cada ano para ver os trabalhos.
+
+<details open>
+<summary><b>🎓 1.º ano · 2026/27</b></summary>
+
+#### 1.º semestre
+
+| Unidade curricular | Projeto | Tecnologias | Nota |
+|---|---|---|:---:|
+| Análise Exploratória de Dados | [Saúde psicológica e bem-estar dos alunos](https://github.com/gleissontrindade-dotcom/aed-caso-pratico-17) | R, Quarto, Excel, Jamovi | ⏳ |
+| Dados na Ciência, Gestão e Sociedade | [Previsão do abandono académico (CRISP-DM)](https://github.com/gleissontrindade-dotcom/dcgs-abandono-escolar) | Orange, Machine Learning | 19,3 |
+| Programação | [Pokégramação: gestão de um estádio Pokémon](https://github.com/gleissontrindade-dotcom/programacao-pokegramacao) | Python (POO) | 20 |
+| Tópicos de Matemática I | [Estudo de funções e métodos numéricos](https://github.com/gleissontrindade-dotcom/topicos-matematica-1) | Python, NumPy, Matplotlib | 20 |
+| Tópicos de Matemática I | [Integração, derivação numérica e EDO](https://github.com/gleissontrindade-dotcom/topicos-matematica-1-trabalho-2) | Python, NumPy, Matplotlib | 20 |
+
+#### 2.º semestre
+
+_Em breve._
+
+</details>
+
+<details>
+<summary><b>🎓 2.º ano · 2027/28</b></summary>
+
+_Em breve._
+
+</details>
+
+<details>
+<summary><b>🎓 3.º ano · 2028/29</b></summary>
+
+_Em breve._
+
+</details>
+
+<sub>Notas de 0 a 20 · ⏳ a aguardar nota</sub>
 
 ## 📊 Estatísticas GitHub
 
